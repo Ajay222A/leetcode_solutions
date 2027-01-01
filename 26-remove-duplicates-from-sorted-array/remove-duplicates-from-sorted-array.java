@@ -4,8 +4,10 @@ class Solution {
 
         for(int j=1;j<nums.length;j++)
         {
-            if(nums[i-1]==nums[j]) continue;
-            else nums[i]=nums[j];i++;
+            if(nums[i-1]!=nums[j]) {
+                nums[i]=nums[j];
+                i++;
+            }
         }
         return i;
     }
